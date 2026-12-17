@@ -1,0 +1,5 @@
+# Secrets — never commit (dev key mnemonics live here)
+keys/
+*.txt
+demo-video/
+relay-gno-rpc.py
